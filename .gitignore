@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+*.py
+*.pyc
+figures/
+data/*
+!data/detection_thresholds.csv
+!data/half_resolution.csv
+!data/moderate_rates.csv
+!data/moderate_summary.json
+!data/robust_thresholds.csv
