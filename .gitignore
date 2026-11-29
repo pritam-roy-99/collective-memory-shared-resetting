@@ -11,3 +11,8 @@ data/*
 !data/moderate_rates.csv
 !data/moderate_summary.json
 !data/robust_thresholds.csv
+!data/resolution_fraction.csv
+!data/kick_thresholds.csv
+!data/certification_bound.csv
+
+!data/depth_use_tradeoff.csv

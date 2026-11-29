@@ -1,8 +1,9 @@
 cff-version: 1.2.0
-message: "Please cite the accompanying manuscript if you use this software."
-title: "How many qubits reveal collective memory under shared resetting?"
+message: "Please cite the accompanying manuscript if you use this code."
+title: "Collective Non-Markovianity under Shared Resetting: An Exponential Certification Barrier"
 authors:
   - family-names: Roy
     given-names: Pritam
-version: 1.0.0
+version: 1.3.0
 type: software
+repository-code: https://github.com/pritam-roy-99/collective-memory-shared-resetting
