@@ -16,3 +16,6 @@ data/*
 !data/certification_bound.csv
 
 !data/depth_use_tradeoff.csv
+
+# Standalone source for revised Fig. 2(c) (not notebook-generated)
+!numerical/first_detection_fraction.py
